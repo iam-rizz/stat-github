@@ -9,19 +9,19 @@
     <img alt="Tests Passing" src="https://github.com/iam-rizz/stat-github/workflows/Test/badge.svg" />
   </a>
   <a href="https://github.com/iam-rizz/stat-github/graphs/contributors">
-    <img alt="GitHub Contributors" src="https://img.shields.io/github/contributors/anuraghazra/github-readme-stats" />
+    <img alt="GitHub Contributors" src="https://img.shields.io/github/contributors/anuraghazra/stat-github" />
   </a>
-  <a href="https://codecov.io/gh/anuraghazra/github-readme-stats">
-    <img alt="Tests Coverage" src="https://codecov.io/gh/anuraghazra/github-readme-stats/branch/master/graph/badge.svg" />
+  <a href="https://codecov.io/gh/anuraghazra/stat-github">
+    <img alt="Tests Coverage" src="https://codecov.io/gh/anuraghazra/stat-github/branch/master/graph/badge.svg" />
   </a>
   <a href="https://github.com/iam-rizz/stat-github/issues">
-    <img alt="Issues" src="https://img.shields.io/github/issues/anuraghazra/github-readme-stats?color=0088ff" />
+    <img alt="Issues" src="https://img.shields.io/github/issues/anuraghazra/stat-github?color=0088ff" />
   </a>
   <a href="https://github.com/iam-rizz/stat-github/pulls">
-    <img alt="GitHub pull requests" src="https://img.shields.io/github/issues-pr/anuraghazra/github-readme-stats?color=0088ff" />
+    <img alt="GitHub pull requests" src="https://img.shields.io/github/issues-pr/anuraghazra/stat-github?color=0088ff" />
   </a>
-  <a href="https://securityscorecards.dev/viewer/?uri=github.com/anuraghazra/github-readme-stats">
-    <img alt="OpenSSF Scorecard" src="https://api.securityscorecards.dev/projects/github.com/anuraghazra/github-readme-stats/badge" />
+  <a href="https://securityscorecards.dev/viewer/?uri=github.com/anuraghazra/stat-github">
+    <img alt="OpenSSF Scorecard" src="https://api.securityscorecards.dev/projects/github.com/anuraghazra/stat-github/badge" />
   </a>
   <br />
   <br />
@@ -101,7 +101,7 @@
 > [!IMPORTANT]
 > Since the GitHub API only [allows 5k requests per hour per user account](https://docs.github.com/en/graphql/overview/resource-limitations), the public Vercel instance hosted on `https://stat-github.vercel.app/api` could possibly hit the rate limiter (see [#1471](https://github.com/iam-rizz/stat-github/issues/1471)). We use caching to prevent this from happening (see https://github.com/iam-rizz/stat-github#common-options). You can turn off these rate limit protections by [deploying your own Vercel instance](#deploy-on-your-own).
 
-<img alt="Uptime Badge" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fgithub-readme-stats-git-monitoring-github-readme-stats-team.vercel.app%2Fapi%2Fstatus%2Fup%3Ftype%3Dshields">
+<img alt="Uptime Badge" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fstat-github-git-monitoring-stat-github-team.vercel.app%2Fapi%2Fstatus%2Fup%3Ftype%3Dshields">
 
 > [!IMPORTANT]
 > We're a small team, and to prioritize, we rely on upvotes :+1:. We use the Top Issues dashboard for tracking community demand (see [#1935](https://github.com/iam-rizz/stat-github/issues/1935)). Do not hesitate to upvote the issues and pull requests you are interested in. We will work on the most upvoted first.
@@ -404,10 +404,10 @@ Yay! You are no longer limited to 6 pinned repositories.
 
 Copy-paste this code into your readme and change the links.
 
-Endpoint: `api/pin?username=iam-rizz&repo=github-readme-stats`
+Endpoint: `api/pin?username=iam-rizz&repo=stat-github`
 
 ```md
-[![Readme Card](https://stat-github.vercel.app/api/pin/?username=iam-rizz&repo=github-readme-stats)](https://github.com/iam-rizz/stat-github)
+[![Readme Card](https://stat-github.vercel.app/api/pin/?username=iam-rizz&repo=stat-github)](https://github.com/iam-rizz/stat-github)
 ```
 
 ### Options
@@ -421,11 +421,11 @@ You can customize the appearance and behavior of the pinned repository card usin
 
 ### Demo
 
-![Readme Card](https://stat-github.vercel.app/api/pin/?username=iam-rizz\&repo=github-readme-stats)
+![Readme Card](https://stat-github.vercel.app/api/pin/?username=iam-rizz\&repo=stat-github)
 
 Use `show_owner` query option to include the repo's owner username
 
-![Readme Card](https://stat-github.vercel.app/api/pin/?username=iam-rizz\&repo=github-readme-stats\&show_owner=true)
+![Readme Card](https://stat-github.vercel.app/api/pin/?username=iam-rizz\&repo=stat-github\&show_owner=true)
 
 # GitHub Gist Pins
 
@@ -465,7 +465,7 @@ The top languages card shows a GitHub user's most frequently used languages.
 > By default, the language card shows language results only from public repositories. To include languages used in private repositories, you should [deploy your own instance](#deploy-on-your-own) using your own GitHub API token.
 
 > [!NOTE]
-> Top Languages does not indicate the user's skill level or anything like that; it's a GitHub metric to determine which languages have the most code on GitHub. It is a new feature of github-readme-stats.
+> Top Languages does not indicate the user's skill level or anything like that; it's a GitHub metric to determine which languages have the most code on GitHub. It is a new feature of stat-github.
 
 > [!WARNING]
 > This card shows language usage only inside your own non-forked repositories, not depending on who the author of the commits is. It does not include your contributions into another users/organizations repositories. Currently there are no way to get this data from GitHub API. If you want this behavior to be improved you can support [this feature request](https://github.com/orgs/community/discussions/18230) created by [@rickstaa](https://github.com/rickstaa) inside GitHub Community.
@@ -528,7 +528,7 @@ By default, only the byte count is used for determining the languages percentage
 You can use the `&exclude_repo=repo1,repo2` parameter to exclude individual repositories.
 
 ```md
-![Top Langs](https://stat-github.vercel.app/api/top-langs/?username=iam-rizz&exclude_repo=github-readme-stats,anuraghazra.github.io)
+![Top Langs](https://stat-github.vercel.app/api/top-langs/?username=iam-rizz&exclude_repo=stat-github,anuraghazra.github.io)
 ```
 
 ### Hide individual languages
@@ -726,7 +726,7 @@ Choose from any of the [default themes](#themes)
 
 *   Customizing repo card
 
-![Customized Card](https://stat-github.vercel.app/api/pin?username=iam-rizz\&repo=github-readme-stats\&title_color=fff\&icon_color=f9f9f9\&text_color=9f9f9f\&bg_color=151515)
+![Customized Card](https://stat-github.vercel.app/api/pin?username=iam-rizz\&repo=stat-github\&title_color=fff\&icon_color=f9f9f9\&text_color=9f9f9f\&bg_color=151515)
 
 *   Gist card
 
@@ -777,7 +777,7 @@ By default, GitHub does not lay out the cards side by side. To do that, you can 
 
 ```html
 <a href="https://github.com/iam-rizz/stat-github">
-  <img align="center" src="https://stat-github.vercel.app/api/pin/?username=iam-rizz&repo=github-readme-stats" />
+  <img align="center" src="https://stat-github.vercel.app/api/pin/?username=iam-rizz&repo=stat-github" />
 </a>
 <a href="https://github.com/anuraghazra/convoychat">
   <img align="center" src="https://stat-github.vercel.app/api/pin/?username=iam-rizz&repo=convoychat" />
@@ -788,7 +788,7 @@ By default, GitHub does not lay out the cards side by side. To do that, you can 
 <summary>:eyes: Show example</summary>
 
 <a href="https://github.com/iam-rizz/stat-github">
-  <img align="center" src="https://stat-github.vercel.app/api/pin/?username=iam-rizz&repo=github-readme-stats" />
+  <img align="center" src="https://stat-github.vercel.app/api/pin/?username=iam-rizz&repo=stat-github" />
 </a>
 <a href="https://github.com/anuraghazra/convoychat">
   <img align="center" src="https://stat-github.vercel.app/api/pin/?username=iam-rizz&repo=convoychat" />
@@ -940,7 +940,7 @@ this takes time. You can use this service for free.
 
 However, if you are using this project and are happy with it or just want to encourage me to continue creating stuff, there are a few ways you can do it:
 
-*   Giving proper credit when you use github-readme-stats on your readme, linking back to it. :D
+*   Giving proper credit when you use stat-github on your readme, linking back to it. :D
 *   Starring and sharing the project. :rocket:
 *   [![paypal.me/anuraghazra](https://ionicabizau.github.io/badges/paypal.svg)](https://www.paypal.me/anuraghazra) - You can make a one-time donation via PayPal. I'll probably buy a ~~coffee~~ tea. :tea:
 
